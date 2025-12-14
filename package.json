@@ -1,0 +1,14 @@
+{
+  "name": "future-wave-ict",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "install:all": "pnpm -w install",
+    "dev:frontend": "pnpm --filter @future-wave/frontend dev",
+    "build:frontend": "pnpm --filter @future-wave/frontend build"
+  }
+}

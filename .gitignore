@@ -1,0 +1,13 @@
+/.vscode/
+node_modules/
+/apps/frontend/node_modules/
+/apps/frontend/.next/
+/apps/backend/bin/
+/apps/backend/obj/
+*.user
+*.suo
+.DS_Store
+.env
+.env.local
+.idea/
+.vs/

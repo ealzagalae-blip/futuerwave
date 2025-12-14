@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "jsx": "react-jsx",
+    "baseUrl": ".",
+    "paths": {
+      "@future-wave/ui": ["packages/ui/src"]
+    }
+  },
+  "exclude": ["node_modules", "apps/backend/**"]
+}

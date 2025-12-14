@@ -1,0 +1,7 @@
+{
+  "name": "@future-wave/ui",
+  "version": "0.1.0",
+  "main": "src/index.ts",
+  "private": true,
+  "types": "src/index.d.ts"
+}
