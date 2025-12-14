@@ -1,0 +1,31 @@
+name: Build Docker Images
+
+on:
+  workflow_dispatch: {}
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up QEMU
+        uses: docker/setup-qemu-action@v2
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v2
+
+      - name: Build backend image
+        run: |
+          docker build -t future-wave-backend:ci ./apps/backend
+
+      - name: Build frontend image
+        run: |
+          docker build -t future-wave-frontend:ci -f ./apps/frontend/Dockerfile ./
+
+      # Note: pushing images to a registry requires credentials (secrets like DOCKER_USERNAME/DOCKER_PASSWORD
+      # or registry-specific tokens). Add a push step and set necessary secrets when ready.
